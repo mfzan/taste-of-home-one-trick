@@ -10,8 +10,8 @@ from pathlib import Path
 
 LINE = (
     "Ibu's sambal terasi: char shrimp paste till the kitchen coughs, "
-    "pound coarse with blistered tomato and bird's-eye chillies, "
-    "flood with hot shallot oil — no neighbour complaints, no home."
+    "pound it coarse with blistered tomato and bird's-eye chillies, "
+    "flood with sizzling shallot oil — no neighbour complaints, no home."
 )
 
 
